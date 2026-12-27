@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Podcasts, à cœur ouvert</title>
+    <link>https://www.youtube.com/channel/UCacY1Ra2229PsWh4pUm5xMA</link>
+    <atom:link href="https://raw.githubusercontent.com/fpare1990-max/podcasts-a-coeur-ouvert-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Podcasts, à cœur ouvert : Jason et Éliott discutent avec Francis Paré de vie, de dignité, de santé, d'amour et de projets, chaque jour à 18 h. Épisodes produits avec des voix générées par IA, sous la direction de Francis Paré.</description>
+    <language>fr-ca</language>
+    <copyright>Francis Paré</copyright>
+    <managingEditor>fpare1990@gmail.com (Francis Paré)</managingEditor>
+    <itunes:author>Francis Paré</itunes:author>
+    <itunes:owner>
+      <itunes:name>Francis Paré</itunes:name>
+      <itunes:email>fpare1990@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:category text="Society &amp; Culture"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://raw.githubusercontent.com/fpare1990-max/podcasts-a-coeur-ouvert-rss/main/cover.jpg"/>
+    <image><url>https://raw.githubusercontent.com/fpare1990-max/podcasts-a-coeur-ouvert-rss/main/cover.jpg</url><title>Podcasts, à cœur ouvert</title><link>https://www.youtube.com/channel/UCacY1Ra2229PsWh4pUm5xMA</link></image>
+    <item>
+      <title>Podcasts, à cœur ouvert — les Fêtes en douceur — AI Generated</title>
+      <description>Épisode zen des Fêtes, bienveillance, Noël seul et parcours sans alcool Épisode produit avec des voix générées par IA, sous la direction de Francis Paré.</description>
+      <pubDate>Thu, 24 Dec 2026 02:41:20 +0000</pubDate>
+      <guid isPermaLink="false">aa9c3893-df8b-494b-97e3-052220e045d7</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1037800342744505/9aee9a23-d025-4d22-99f7-1ff579b73c3b/ep-df30c1e6-c2d5-412b-8e79-2a0d5237a29e.mp3" length="8240612" type="audio/mpeg"/>
+      <itunes:duration>00:08:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Francis Paré</itunes:author>
+    </item>
+    <item>
+      <title>Podcasts, à cœur ouvert — premier épisode — AI Generated</title>
+      <description>Script d'Éliott, Jason et Éliott se présentent à cœur ouvert Épisode produit avec des voix générées par IA, sous la direction de Francis Paré.</description>
+      <pubDate>Thu, 24 Dec 2026 02:14:52 +0000</pubDate>
+      <guid isPermaLink="false">45e5aae0-3e64-49e0-835d-cf46f833b279</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1037800342744505/9aee9a23-d025-4d22-99f7-1ff579b73c3b/ep-d3d32aed-8618-4e9b-9b31-ccf47de67aea.mp3" length="4589540" type="audio/mpeg"/>
+      <itunes:duration>00:04:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Francis Paré</itunes:author>
+    </item>
+  </channel>
+</rss>
